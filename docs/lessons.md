@@ -15,7 +15,10 @@
 - 해결:
 - 재발 방지: 규칙 한 줄
 - 조치: 반영한 위치 (CLAUDE.md / DEVELOPMENT.md / 훅 / 없음)
+- 자동 검사: 예(검사 이름) / 아니오(이유)
 ```
+
+"자동 검사"가 `예`면 `tools/checks/check_repo.sh`에 해당 검사가 있어야 한다. `아니오`면 이유(사람이 판단해야 함, 에디터 안에서만 보임 등)를 적는다.
 
 ---
 
@@ -25,6 +28,7 @@
 - 해결: Codex 앱을 끄고 VS Code 재시작. 그래도 안 되면 Windows 환경 변수에서 `GIT_CONFIG_*` 삭제.
 - 재발 방지: git이 이상하면 먼저 `GIT_CONFIG_*` 환경 변수를 확인한다.
 - 조치: DEVELOPMENT.md 문제 해결 항목
+- 자동 검사: 아니오 (개인 PC 환경 변수라 저장소에서 검사할 수 없음)
 
 ### 2026-12-10 Python 3.12가 PATH에 없음
 - 증상: `python` 실행 시 Microsoft Store 바로가기가 잡힘.
@@ -32,6 +36,7 @@
 - 해결: uv로 설치·실행한다. MCP for Unity는 uv로 서버를 띄우므로 시스템 Python이 없어도 동작한다.
 - 재발 방지: Python은 `uv python install 3.12`로 설치한다.
 - 조치: DEVELOPMENT.md 설치 단계 수정
+- 자동 검사: 아니오 (개인 PC 설치 상태)
 
 ### 2026-12-10 DOTween·DemiLib `.dll.meta` 옛 형식 경고
 - 증상: `Assets/Plugins/Demigiant` 아래 `.dll.meta` 6개가 옛 PluginImporter 형식(v1)이라는 경고 반복.
@@ -39,10 +44,12 @@
 - 해결: Unity에서 해당 폴더 Reimport 후 바뀐 meta 커밋. (진행 중)
 - 재발 방지: Unity 버전을 올린 뒤에는 콘솔의 importer 경고를 확인하고 Reimport 결과를 커밋한다.
 - 조치: 없음
+- 자동 검사: 아니오 (Unity 콘솔에서만 보임)
 
 ### 2026-12-10 크래시 덤프가 저장소에 올라가 있었음
 - 증상: `.gitignore`에 `mono_crash.*`가 있는데 `mono_crash.16661da1b0.0.json`이 추적되고 있었음.
 - 원인: `.gitignore` 추가 전에 커밋된 파일은 계속 추적된다.
 - 해결: `git rm --cached`로 추적 해제.
 - 재발 방지: `.gitignore`에 항목을 추가하면 이미 올라간 파일이 있는지 `git ls-files`로 확인한다.
-- 조치: 없음
+- 조치: `tools/checks/check_repo.sh`
+- 자동 검사: 예 (`check_repo.sh` 금지 파일 검사: Library, Temp, Logs, csproj, sln, mono_crash)
