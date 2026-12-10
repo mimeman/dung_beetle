@@ -44,6 +44,8 @@
 - `CLAUDE.md`: Claude가 이 저장소에서 따르는 작업 규칙
 - `docs/lessons.md`: 문제 → 원인 → 재발 방지 규칙 기록. 30분 이상 걸린 문제나 다른 PC에서도 생길 문제는 여기에 남긴다.
 - `docs/level-design.md`: 레벨 디자인 규칙
+- `docs/design.md`: 기획서 v2
+- `docs/pipeline.md`: 모델링 · 애니메이션 · 업그레이드 정리 대상
 
 ## 문제 해결
 
