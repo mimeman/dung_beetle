@@ -1,0 +1,27 @@
+# 저장소 검사 — tools/checks/check_repo.sh를 PR과 main 푸시에서 돌린다.
+name: checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check-repo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          lfs: false
+
+      - name: ffmpeg 설치 (사운드 검사용)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: 검사 (PR)
+        if: github.event_name == 'pull_request'
+        run: bash tools/checks/check_repo.sh --range "origin/${{ github.base_ref }}...HEAD"
+
+      - name: 검사 (push)
+        if: github.event_name == 'push' && github.event.before != '0000000000000000000000000000000000000000'
+        run: bash tools/checks/check_repo.sh --range "${{ github.event.before }}...${{ github.sha }}"
