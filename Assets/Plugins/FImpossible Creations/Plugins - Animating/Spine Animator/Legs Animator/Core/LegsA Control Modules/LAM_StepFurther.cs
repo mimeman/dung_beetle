@@ -44,7 +44,7 @@ namespace FIMSpace.FProceduralAnimation
             {
                 if (LA.Rigidbody && LA.Rigidbody.isKinematic == false)
                 {
-                    yNeutralVelo = LA.ToRootLocalSpaceVec(LA.Rigidbody.velocity);
+                    yNeutralVelo = LA.ToRootLocalSpaceVec(LA.Rigidbody.linearVelocity);
                 }
                 else if (LA.usingCustomDesiredMovementDirection)
                 {

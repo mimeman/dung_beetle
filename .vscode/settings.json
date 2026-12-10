@@ -51,5 +51,6 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "dung_beetle.sln"
+    "dotnet.defaultSolution": "dung_beetle.slnx",
+    "git.autofetch": true
 }

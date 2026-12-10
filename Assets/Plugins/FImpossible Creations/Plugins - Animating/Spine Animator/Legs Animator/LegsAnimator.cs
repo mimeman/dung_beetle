@@ -208,7 +208,7 @@ namespace FIMSpace.FProceduralAnimation
             if (!UseRigidbodyVelocityForIsMoving) return;
             if (!Rigidbody) return;
 
-            Vector3 localVelo = ToRootLocalSpaceVec(Rigidbody.velocity);
+            Vector3 localVelo = ToRootLocalSpaceVec(Rigidbody.linearVelocity);
             localVelo.y = 0f;
             bool moving = (localVelo.magnitude) > ScaleReferenceNoScale * 0.02f;
             User_SetIsMoving(moving);
@@ -242,7 +242,7 @@ namespace FIMSpace.FProceduralAnimation
             _MainBlendNoRagdolling = LegsAnimatorBlend * cullingBlend * protectedBlend;
             _MainBlend = _MainBlendNoRagdolling * RagdolledDisablerBlend;
             _MainBlendPlusGrounded = _MainBlend * IsGroundedBlend;
-            if (Mecanim != null) AnimatePhysics = Mecanim.updateMode == AnimatorUpdateMode.AnimatePhysics;
+            if (Mecanim != null) AnimatePhysics = Mecanim.updateMode == AnimatorUpdateMode.Fixed;
 
             if (_lastMainBlend != _MainBlend)
             {

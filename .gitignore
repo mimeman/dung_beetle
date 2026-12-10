@@ -38,6 +38,8 @@ ExportedObj/
 *.csproj
 *.unityproj
 *.sln
+*.slnx
+mono_crash.*
 *.suo
 *.tmp
 *.user

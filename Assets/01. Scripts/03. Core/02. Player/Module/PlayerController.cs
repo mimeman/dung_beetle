@@ -144,7 +144,7 @@ public class PlayerController : MonoBehaviour
         Vector3 moveDir = GetCameraBasedDirection(input);
 
         Vector3 targetVel = moveDir * speed;
-        Vector3 currentVel = new Vector3(Rb.velocity.x, 0, Rb.velocity.z);
+        Vector3 currentVel = new Vector3(Rb.linearVelocity.x, 0, Rb.linearVelocity.z);
 
         float accel = (input.magnitude > 0)
             ? Stats.movement.acceleration
@@ -154,7 +154,7 @@ public class PlayerController : MonoBehaviour
             currentVel, targetVel, accel * Time.fixedDeltaTime
         );
 
-        Rb.velocity = new Vector3(newVel.x, Rb.velocity.y, newVel.z);
+        Rb.linearVelocity = new Vector3(newVel.x, Rb.linearVelocity.y, newVel.z);
 
         if (input.sqrMagnitude > 0.01f)
         {
@@ -169,7 +169,7 @@ public class PlayerController : MonoBehaviour
 
     public void Jump(float force)
     {
-        Rb.velocity = new Vector3(Rb.velocity.x, 0, Rb.velocity.z);
+        Rb.linearVelocity = new Vector3(Rb.linearVelocity.x, 0, Rb.linearVelocity.z);
         Rb.AddForce(Vector3.up * force, ForceMode.Impulse);
     }
 

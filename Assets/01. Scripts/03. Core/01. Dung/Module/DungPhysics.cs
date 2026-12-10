@@ -27,20 +27,20 @@ public class DungPhysics : MonoBehaviour
         _rb = GetComponent<Rigidbody>();
         _collider = GetComponent<SphereCollider>();
 
-        PhysicMaterial mat = new PhysicMaterial
+        PhysicsMaterial mat = new PhysicsMaterial
         {
             bounciness = stats.physics.bounciness,
             dynamicFriction = stats.physics.friction,
             staticFriction = stats.physics.friction,
-            frictionCombine = PhysicMaterialCombine.Average,
-            bounceCombine = PhysicMaterialCombine.Average
+            frictionCombine = PhysicsMaterialCombine.Average,
+            bounceCombine = PhysicsMaterialCombine.Average
         };
 
         _collider.material = mat;
 
         _rb.mass = initialMass;
-        _rb.drag = 0.1f;
-        _rb.angularDrag = stats.physics.friction;
+        _rb.linearDamping = 0.1f;
+        _rb.angularDamping = stats.physics.friction;
 
         _rb.interpolation = RigidbodyInterpolation.Interpolate;
         _rb.collisionDetectionMode = CollisionDetectionMode.Continuous;
@@ -67,7 +67,7 @@ public class DungPhysics : MonoBehaviour
         if (isGrabbed)
         {
             // 잡았을 때는 잘 굴러가도록 저항을 낮춤
-            _rb.angularDrag = 0.05f;
+            _rb.angularDamping = 0.05f;
 
             // 물리 엔진이 자고 있으면 깨워서 즉각 반응하게 함
             if (_rb.IsSleeping()) _rb.WakeUp();
@@ -75,7 +75,7 @@ public class DungPhysics : MonoBehaviour
         else
         {
             float originalFriction = (_stats != null) ? _stats.physics.friction : 0.5f;
-            _rb.angularDrag = originalFriction;
+            _rb.angularDamping = originalFriction;
         }
     }
 

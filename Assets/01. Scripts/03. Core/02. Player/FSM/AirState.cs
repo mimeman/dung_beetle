@@ -52,7 +52,7 @@ public class AirState : PlayerState
     #region State Transition Checks
     private void CheckLanding()
     {
-        if (player.CheckIfGrounded() && player.Rb.velocity.y <= 0.01f)
+        if (player.CheckIfGrounded() && player.Rb.linearVelocity.y <= 0.01f)
         {
             player.AbilityManager.StartJumpCooldown();
             stateMachine.ChangeState(player.IdleState);

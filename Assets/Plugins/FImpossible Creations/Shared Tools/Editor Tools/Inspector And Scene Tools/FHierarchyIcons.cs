@@ -13,14 +13,26 @@ public class FHierarchyIcons
     static FHierarchyIcons()
     {
 #if UNITY_EDITOR
+#if UNITY_6000_7_OR_NEWER
+        EditorApplication.hierarchyWindowItemByEntityIdOnGUI += EvaluateIcons;
+#else
         EditorApplication.hierarchyWindowItemOnGUI += EvaluateIcons;
+#endif
 #endif
     }
 
+#if UNITY_6000_7_OR_NEWER
+    private static void EvaluateIcons(EntityId instanceId, Rect selectionRect)
+#else
     private static void EvaluateIcons(int instanceId, Rect selectionRect)
+#endif
     {
 #if UNITY_EDITOR
+#if UNITY_6000_7_OR_NEWER
+        GameObject go = EditorUtility.EntityIdToObject(instanceId) as GameObject;
+#else
         GameObject go = EditorUtility.InstanceIDToObject(instanceId) as GameObject;
+#endif
         if (go == null) return;
 
         IFHierarchyIcon slotCon = go.GetComponent<IFHierarchyIcon>();

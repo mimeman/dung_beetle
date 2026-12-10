@@ -77,9 +77,9 @@ public class DungPhysicsHandler : MonoBehaviour
         if (!_isGrounded) return;
 
         // Y축 속도가 위로 가는 경우 억제
-        if (_rb.velocity.y > 0.1f)
+        if (_rb.linearVelocity.y > 0.1f)
         {
-            _rb.velocity = new Vector3(_rb.velocity.x, 0, _rb.velocity.z);
+            _rb.linearVelocity = new Vector3(_rb.linearVelocity.x, 0, _rb.linearVelocity.z);
         }
 
         // 추가로 아래 방향 힘 적용

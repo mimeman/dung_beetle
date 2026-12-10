@@ -46,7 +46,7 @@ public class DungBallController : MonoBehaviour, IDungInteractable, IGrowable
         _currentRadius = _stats.growth.initialRadius;
 
         _rb.mass = _currentMass;
-        _rb.drag = _stats.physics.friction;
+        _rb.linearDamping = _stats.physics.friction;
         _rb.interpolation = RigidbodyInterpolation.Interpolate;
         _rb.collisionDetectionMode = CollisionDetectionMode.Continuous;
 

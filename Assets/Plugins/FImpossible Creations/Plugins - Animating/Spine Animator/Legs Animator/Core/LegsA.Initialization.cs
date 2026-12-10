@@ -66,7 +66,7 @@ namespace FIMSpace.FProceduralAnimation
             AllowUpdate = true;
 
             InitializeGetStepInfoReceiver();
-            if (Mecanim) AnimatePhysics = Mecanim.updateMode == AnimatorUpdateMode.AnimatePhysics;
+            if (Mecanim) AnimatePhysics = Mecanim.updateMode == AnimatorUpdateMode.Fixed;
 
             //StepHeatmap_Setup();
 

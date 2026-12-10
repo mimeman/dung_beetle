@@ -45,13 +45,13 @@ public class DungAudio : MonoBehaviour
     // 구르는 속도에 맞춰 볼륨/피치 조절
     private void HandleRollSound()
     {
-        if (!_isGrounded || _rb.velocity.sqrMagnitude < 0.1f)
+        if (!_isGrounded || _rb.linearVelocity.sqrMagnitude < 0.1f)
         {
             _rollSource.volume = Mathf.Lerp(_rollSource.volume, 0f, Time.deltaTime * 5f);
             return;
         }
 
-        float speed = _rb.velocity.magnitude;
+        float speed = _rb.linearVelocity.magnitude;
         float targetVol = Mathf.Clamp01(speed / 10.0f);
         float targetPitch = Mathf.Lerp(0.8f, _stats.visual.maxPitch, speed / 10.0f);
 

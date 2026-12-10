@@ -1185,7 +1185,11 @@ return 1f;
         [SerializeField] private Collider MainCollider;
         private Collider tempReplaceCollider;
 
+#if UNITY_6000_7_OR_NEWER
+        private EntityId id;
+#else
         private int id;
+#endif
         public int subID;
         private Texture tex;
 
@@ -1203,9 +1207,17 @@ return 1f;
                     return null;
                 }
 
+#if UNITY_6000_7_OR_NEWER
+                if (tex == null || id != Prefab.GetEntityId())
+#else
                 if (tex == null || id != Prefab.GetInstanceID())
+#endif
                 {
+#if UNITY_6000_7_OR_NEWER
+                    id = Prefab.GetEntityId();
+#else
                     id = Prefab.GetInstanceID();
+#endif
 #if UNITY_EDITOR
                     tex = AssetPreview.GetAssetPreview(Prefab);
 #endif

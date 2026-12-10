@@ -1,5 +1,5 @@
 ﻿using UnityEngine;
-using Cinemachine;
+
 using System.Collections;
 
 public class CameraManager : MonoBehaviour
@@ -7,8 +7,8 @@ public class CameraManager : MonoBehaviour
     public static CameraManager Instance { get; private set; }
 
     [Header("vcam 연결")]
-    public CinemachineVirtualCamera vcamQuarter;
-    public CinemachineVirtualCamera vcamFPS;
+    public Unity.Cinemachine.CinemachineVirtualCamera vcamQuarter;
+    public Unity.Cinemachine.CinemachineVirtualCamera vcamFPS;
 
     [Header("쿼터뷰 - 우클릭 궤도 회전")]
     public Transform orbitTarget;

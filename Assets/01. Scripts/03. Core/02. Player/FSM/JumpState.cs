@@ -25,7 +25,7 @@ public class JumpState : AirState
         base.LogicUpdate();
 
         // 상승하다가 속도가 떨어지기 시작하면 Fall 상태로 자연스럽게 전환
-        if (player.Rb.velocity.y < 0)
+        if (player.Rb.linearVelocity.y < 0)
         {
             stateMachine.ChangeState(player.FallState);
         }
