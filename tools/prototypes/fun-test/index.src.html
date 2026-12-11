@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>쇠똥구리 재미 검증 프로토타입</title>
+<style>
+body{margin:0;overflow:hidden;background:#000;font-family:system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#fff}
+#msg{position:fixed;left:50%;bottom:16%;transform:translateX(-50%);font-size:22px;text-align:center;white-space:pre-line;text-shadow:0 2px 8px #000a;transition:opacity .8s;opacity:0;pointer-events:none}
+#cap{position:fixed;left:24px;top:20px;font-size:20px;font-weight:600;background:#0008;padding:8px 14px;border-radius:8px;opacity:0;transition:opacity .5s;white-space:pre-line}
+#intro{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#0009;transition:opacity 1.5s;pointer-events:none;text-align:center;line-height:1.7}
+#intro h1{font-weight:500;font-size:28px;margin:0 0 12px}
+#grassVeil{position:fixed;inset:0;background:radial-gradient(ellipse at center,#0000 20%,#2f5a1e 75%);opacity:0;pointer-events:none;transition:opacity .3s}
+#panel{position:fixed;right:12px;top:12px;background:#000b;padding:10px 12px;border-radius:8px;font-size:13px;width:250px;line-height:1.6}
+#panel.hide{display:none}#panel button{margin:2px;font-size:12px}#preset{color:#ffd27a}
+label{display:block}input[type=range]{width:120px;vertical-align:middle}
+</style></head><body>
+<div id="grassVeil"></div><div id="msg"></div><div id="cap"></div>
+<div id="intro"><h1>가장 낮은 곳에서 가장 빛나는 별로</h1>재미 검증 프로토타입 (회색 박스)<br><br>
+WASD 이동 · 경단 쪽으로 걸으면 밀기 · Space 점프<br>E 경단 위에 올라서기/내리기 · Q(누르고 있기) 하늘 보기 · R 체크포인트 · 마우스 드래그 시점<br>Tab 설정 패널</div>
+<div id="panel"><b>버전</b> <span id="preset"></span><div id="presets"></div><hr>
+<label><input type="checkbox" id="rollback"> ① 놓치면 굴러 내려감</label>
+<label><input type="checkbox" id="sizeMatters"> ② 클수록 무거움 (크기 = 도구)</label>
+<label><input type="checkbox" id="grassBlocks"> ④ 경단 위에서만 별이 보임</label>
+<label><input type="checkbox" id="fallStars"> ③ 넘어지면 별이 뜸</label><hr>
+<label>미는 힘 <input type="range" id="pushF" min="2" max="12" step="0.5"> <span id="pushFV"></span></label>
+<label>버티는 힘 <input type="range" id="holdH" min="2" max="12" step="0.5"> <span id="holdHV"></span></label>
+<label>경사 중력 <input type="range" id="slopeG" min="3" max="12" step="0.5"> <span id="slopeGV"></span></label>
+<small>체크 해제 = 그 기능 없이 플레이. Tab으로 숨김.</small></div>
+<script>/*BUNDLE*/</script></body></html>
