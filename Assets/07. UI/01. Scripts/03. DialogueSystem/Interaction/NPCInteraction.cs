@@ -5,7 +5,7 @@ using UnityEngine;
 public class NPCInteraction : MonoBehaviour, IInteractable
 {
     // [SerializeField] private CinemachineCamera _cinemachineCamera;
-    [SerializeField] private Unity.Cinemachine.CinemachineVirtualCamera _cinemachineCamera;
+    [SerializeField] private Unity.Cinemachine.CinemachineVirtualCameraBase _cinemachineCamera;
     [Header("Data Source")]
     [SerializeField] private NPCDialogueSO _npcData;
 

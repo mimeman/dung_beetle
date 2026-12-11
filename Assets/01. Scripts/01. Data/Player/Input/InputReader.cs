@@ -35,7 +35,12 @@ namespace Dung.Inputs
 
         private void OnDisable()
         {
+            if (_inputActions == null) return;
+
+            // 맵을 끈 뒤 Dispose하고 비워야 다음 OnEnable에서 새로 만들고, 종료 시 누수 경고가 안 뜬다
             _inputActions.Player.Disable();
+            _inputActions.Dispose();
+            _inputActions = null;
         }
 
         public void OnMove(InputAction.CallbackContext context) => MoveEvent?.Invoke(context.ReadValue<Vector2>());

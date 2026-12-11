@@ -7,8 +7,8 @@ public class CameraManager : MonoBehaviour
     public static CameraManager Instance { get; private set; }
 
     [Header("vcam 연결")]
-    public Unity.Cinemachine.CinemachineVirtualCamera vcamQuarter;
-    public Unity.Cinemachine.CinemachineVirtualCamera vcamFPS;
+    public Unity.Cinemachine.CinemachineVirtualCameraBase vcamQuarter;
+    public Unity.Cinemachine.CinemachineVirtualCameraBase vcamFPS;
 
     [Header("쿼터뷰 - 우클릭 궤도 회전")]
     public Transform orbitTarget;
@@ -59,8 +59,8 @@ public class CameraManager : MonoBehaviour
     private void Awake()
     {
         Instance = this;
-        _input = FindObjectOfType<PlayerInputHandler>();
-        _player = FindObjectOfType<PlayerController>();
+        _input = FindFirstObjectByType<PlayerInputHandler>();
+        _player = FindFirstObjectByType<PlayerController>();
 
         if (orbitTarget != null)
             _currentYaw = orbitTarget.eulerAngles.y;
