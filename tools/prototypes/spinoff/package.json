@@ -1,0 +1,6 @@
+{
+  "name": "dung-spinoff-prototypes",
+  "private": true,
+  "scripts": { "build": "bash build.sh" },
+  "dependencies": { "esbuild": "0.24.0", "three": "0.170.0" }
+}
