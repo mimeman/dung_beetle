@@ -9,7 +9,8 @@
 
 | 폴더 | 내용 | 쓰는 곳 |
 |---|---|---|
-| `base/` | 기준 모델: 원본 로우폴리(`Assets/TripoModels/DungBeetle/Old Version/Player.fbx`)를 비율 그대로 매끈하게 다듬은 GLB, 4면도, 원본 비교 | **비율의 정답.** Codex 모델링 기준 |
+| `original/` | 원본 로우폴리(`Assets/TripoModels/DungBeetle/Old Version/Player.fbx`)의 4면도 | **비율의 정답.** Codex 모델링 기준 (v3.1) |
+| `base/` | 원본을 자동으로 매끈하게 다듬은 GLB, 4면도, 원본 비교 | 쓰지 않음. 색 경계 얼룩, 표면 혹, 입 구멍이 남아 Codex 참고에서 뺌 |
 | `source/` | AI 시안 시트 3장: 4면도, 부위 분해도, 표정 스티커 | 분해도는 자르는 위치만 참고 (Codex v3). 비율 참고 금지 |
 | `parts/` | 부위 11개, 1024 px 정사각형 흰 배경 | 쓰지 않음 (v1용, 비율이 원본과 다름) |
 | `face/` | 표정 6종 × 입, 눈썹, 눈꺼풀, 512 px 투명 배경 | Unity 얼굴 데칼 |
