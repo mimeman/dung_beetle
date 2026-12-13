@@ -106,8 +106,37 @@ A cute stylized dung ball game item, perfectly round, soft and smooth like a chu
 Game item concept sheet, 16:9: twelve cute stylized dung balls in a 4 by 3 grid on a cream background, each with a small English label: COW, HORSE, RABBIT, GOAT, CHICKEN, WORM, ELEPHANT, BIRD, CAT, BAT, GOLDEN, UNICORN. Common items have a grey frame, rare a blue frame, legendary a gold frame. Soft, toy-like, glossy, not dirty.
 ```
 
+## 5. 04 문서 삽화 (주요 재미, 플레이 방식)
+
+- 도구: GPT 이미지 (16:9). 캐릭터 레퍼런스로 `art/base/beetle_base_4view.png`를 꼭 첨부함
+- 사유: 비율의 정답은 기준 모델. 첨부 없이 뽑으면 v1처럼 넓고 납작해짐
+- 모든 프롬프트 끝에 붙임
+
+```text
+Use the attached 4-view as the exact character design: same round barrel body (as deep as it is wide), head narrower than the shoulders, short straight legs, short arms, two big 3D eyeballs, three tones of the same brown (darkest glossy shell, medium head, light matte belly and limbs). Do not make the body wider or flatter. Each beetle may have a different body hue. Stylized smooth vinyl-toy look, bright party-game lighting, insect-eye-level nature setting, no text, no UI.
+```
+
+### 5-1. 대표 장면: 밀어내기 사고
+
+```text
+Wide action shot, 16:9, slightly high three-quarter camera. A small green island surrounded by bright blue sea. On the sandy edge, one dung beetle with a big dung ball slams into another beetle whose dung ball is tiny and cracked; the victim flies backwards off the edge toward the water with a shocked face, splash droplets in the air. A third beetle in the background laughs and points. Pebbles and dung chunks scattered on the grass.
+```
+
+### 5-2. 굴리는 자세: 뒷다리 물구나무
+
+```text
+Character pose illustration, 16:9, side three-quarter view. One dung beetle doing a handstand: both hands planted on the grass, head low near the ground and facing the camera with a determined straining face, body tipped forward and upside down, both hind legs raised up behind it pressing against a large dung ball. The beetle walks backwards pushing the ball, motion lines behind the ball. Clean light background with a little grass.
+```
+
+### 5-3. 한 판 전체: 좁혀 오는 방귀 안개
+
+```text
+Top-down overview, 16:9, slight perspective. A round grassy island in the sea, about the size of a small arena, with a few rocks and bushes, three brown dung piles with a soft yellow ring around each, and six small dung beetles of different colors pushing balls of different sizes. A thick glowing lime-green fart fog wall closes in from the edges toward the center, leaving a smaller safe circle. Playful, readable, like a party game key art.
+```
+
 ## 변경 이력
 
 | 날짜 | 변경 내용 | 사유 |
 |---|---|---|
 | 2026-12-12 | 초안 작성 | AI 모델링 테스트 준비 |
+| 2026-12-13 | 5장 04 문서 삽화 3종 추가. 기준 모델 4면도 첨부 규칙 | 비율이 틀어지지 않게 함 |
