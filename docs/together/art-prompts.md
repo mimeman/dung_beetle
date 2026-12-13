@@ -116,10 +116,10 @@ Game item concept sheet, 16:9: twelve cute stylized dung balls in a 4 by 3 grid 
 Use the attached 4-view as the exact character design: same round barrel body (as deep as it is wide), head narrower than the shoulders, short straight legs, short arms, two big 3D eyeballs, three tones of the same brown (darkest glossy shell, medium head, light matte belly and limbs). Do not make the body wider or flatter. Each beetle may have a different body hue. Stylized smooth vinyl-toy look, bright party-game lighting, insect-eye-level nature setting, no text, no UI.
 ```
 
-### 5-1. 대표 장면: 밀어내기 사고
+### 5-1. 대표 장면: 끼우고 밀기
 
 ```text
-Wide action shot, 16:9, slightly high three-quarter camera. A small green island surrounded by bright blue sea. On the sandy edge, one dung beetle with a big dung ball slams into another beetle whose dung ball is tiny and cracked; the victim flies backwards off the edge toward the water with a shocked face, splash droplets in the air. A third beetle in the background laughs and points. Pebbles and dung chunks scattered on the grass.
+Wide action shot, 16:9, slightly high three-quarter camera. A small green island surrounded by bright blue sea. On the sandy edge, one dung beetle in a handstand pushes its dung ball into another beetle who is stuck halfway inside a soggy, dripping dark wet dung ball, legs flailing with a panicked face; both are about to tip over the edge into the water. A third beetle in the background holds a small wooden bat, laughing and pointing, next to a cracked dung ball with chunks broken off. A water puddle and a dropped water flask lie on the grass.
 ```
 
 ### 5-2. 굴리는 자세: 뒷다리 물구나무
@@ -131,7 +131,7 @@ Character pose illustration, 16:9, side three-quarter view. One dung beetle doin
 ### 5-3. 한 판 전체: 좁혀 오는 방귀 안개
 
 ```text
-Top-down overview, 16:9, slight perspective. A round grassy island in the sea, about the size of a small arena, with a few rocks and bushes, three brown dung piles with a soft yellow ring around each, and six small dung beetles of different colors pushing balls of different sizes. A thick glowing lime-green fart fog wall closes in from the edges toward the center, leaving a smaller safe circle. Playful, readable, like a party game key art.
+Top-down overview, 16:9, slight perspective. A round grassy island in the sea, about the size of a small arena, with a few bushes, three small water puddles, scattered pickup items (small wooden bats and water flasks), and six small dung beetles of different colors pushing dung balls, some balls cracked with chunks missing, one ball dark and wet. A thick glowing lime-green fart fog wall closes in from the edges toward the center, leaving a smaller safe circle. Playful, readable, like a party game key art.
 ```
 
 ## 변경 이력
@@ -140,3 +140,4 @@ Top-down overview, 16:9, slight perspective. A round grassy island in the sea, a
 |---|---|---|
 | 2026-12-12 | 초안 작성 | AI 모델링 테스트 준비 |
 | 2026-12-13 | 5장 04 문서 삽화 3종 추가. 기준 모델 4면도 첨부 규칙 | 비율이 틀어지지 않게 함 |
+| 2026-12-13 | 5-1, 5-3을 새 규칙(물, 방망이, 끼임, 부위별 붕괴)에 맞게 고침 | 04 문서 메인 하나로 좁힘 |
