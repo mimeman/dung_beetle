@@ -104,6 +104,7 @@ ffmpeg가 있을 때만 검사한다. 없으면 건너뛰고 알린다(CI에는 
 
 | 경로 | 도구 | 날짜 | 플레이어 노출 | 손본 내용 | 비고 |
 |---|---|---|---|---|---|
+| `docs/together/art/beetle_v3.1/` | Codex (Blender) | 2026-12-13 | 예 (예정) | 원본 `Player.fbx` 표면 재구성, 10부위 분리, Generic 리그, 텍스처 | 똥 투게더용. Unity 반입 후 `Assets/AI/Characters/Beetle/`로 |
 
 - 플레이어 노출: `예`(게임 안에 보임·들림) / `아니오`(테스트, 참고용). Steam 공개 대상은 `예`만.
 
